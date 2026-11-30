@@ -1,6 +1,6 @@
 {
   "product": "hospibank",
-  "published": "2026-11-22",
+  "published": "2026-11-30",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "74332e7216ca1d6cc4619014706a3192d45ce0f3b277b9c12dd69f2c2f8f72f9",
-      "size": 21192404,
-      "built": "2026-11-22",
-      "notes": "Hospibank 1.0.0, re-issued 2026-11-22: Phase 49 (documents and files for everyone, every hospital document out from any computer) and a fix: a hospital licence with Word and no clinic word no longer closes the out-patient screens."
+      "sha256": "f3d322a785ef0c194f55342db7a802226ddae76209996790348451987be4306d",
+      "size": 21384612,
+      "built": "2026-11-30",
+      "notes": "Hospibank 1.0.0 re-issued: free editing. Any entry may take another time and be corrected in place by a person allowed to edit entries; the administrator sees every change under History; prints show each entry as it stands."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "11b64f0c27286c5074390f3523cd571241526f6ef87eb2ccc250b5d84fa9865f",
-      "size": 21360291,
-      "built": "2026-11-22",
-      "notes": "Hospibank 1.0.0, re-issued 2026-11-22: Phase 49 (documents and files for everyone, every hospital document out from any computer) and a fix: a hospital licence with Word and no clinic word no longer closes the out-patient screens."
+      "sha256": "9a4a1ede2cb0d0cc93ac4a661387bd546cbb0c84ce584e30ad2b7262b58a6238",
+      "size": 21529715,
+      "built": "2026-11-30",
+      "notes": "Hospibank 1.0.0 re-issued: free editing. Any entry may take another time and be corrected in place by a person allowed to edit entries; the administrator sees every change under History; prints show each entry as it stands."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "1d81176913cae6523efc8ea979bf1b98cf3fe1ea1b84f20ebd46d6c85ac81dfe",
-      "size": 21102194,
-      "built": "2026-11-22",
-      "notes": "Hospibank 1.0.0, re-issued 2026-11-22: Phase 49 (documents and files for everyone, every hospital document out from any computer) and a fix: a hospital licence with Word and no clinic word no longer closes the out-patient screens."
+      "sha256": "e1dd951f22e0ea1a75aaaef5930da31f141d5b5ede27a8efaed0acae4b333a67",
+      "size": 21271205,
+      "built": "2026-11-30",
+      "notes": "Hospibank 1.0.0 re-issued: free editing. Any entry may take another time and be corrected in place by a person allowed to edit entries; the administrator sees every change under History; prints show each entry as it stands."
     }
   ]
 }

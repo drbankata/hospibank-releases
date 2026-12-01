@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "b758e14d665bd6f575afd01de22f17af714fa02475aaa94385798b66c33433c7",
-      "size": 21649658,
+      "sha256": "4b473b34e6c49e40c2fd4ba95343aa86336680b3dced99fe7ffda59189d4d005",
+      "size": 21673439,
       "built": "2026-12-01",
-      "notes": "Dictation: speak instead of typing (prepaid minutes); Dictate form on every hospital form with three or more readings."
+      "notes": "Merging a duplicate patient (link, nothing moved); the server installer runs without message boxes; work areas limit reading and printing; fixes from the every-role test."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "013698440e2fb3e5fba69a98c1866d4e259fd1db047cf616a468f20e45c089b6",
-      "size": 21804728,
+      "sha256": "2eb539d63044eb22c36a3fa44228ab08124953b4092ed681207c2f59d83ab48b",
+      "size": 21863699,
       "built": "2026-12-01",
-      "notes": "Dictation: speak instead of typing (prepaid minutes); Dictate form on every hospital form with three or more readings."
+      "notes": "Merging a duplicate patient (link, nothing moved); the server installer runs without message boxes; work areas limit reading and printing; fixes from the every-role test."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "8f65571ab17d5d9559fba7db8cd640e19b6b08ff875a365917b08ec0ce658413",
-      "size": 21562041,
+      "sha256": "a5cb818b1798e2cdee3895b3bee9942792291e55c1e9ad2be08d8afb44294880",
+      "size": 21599261,
       "built": "2026-12-01",
-      "notes": "Dictation: speak instead of typing (prepaid minutes); Dictate form on every hospital form with three or more readings."
+      "notes": "Merging a duplicate patient (link, nothing moved); the server installer runs without message boxes; work areas limit reading and printing; fixes from the every-role test."
     }
   ]
 }

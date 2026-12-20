@@ -1,6 +1,6 @@
 {
   "product": "hospibank",
-  "published": "2026-12-08",
+  "published": "2026-12-20",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "5ca2e489c210c0135d308f2d95029207e13fcf4037bc87a6a88361e49c69bb61",
-      "size": 22134885,
-      "built": "2026-12-08",
-      "notes": "Version 1.0.0 re-issued with the fixes from the every-role test of the hospital system (patient safety, restricted records, billing, dates and words on screens and prints)."
+      "sha256": "035370612e6ff673619b3f57ad1bca4f6df7a9902f77f45da0f98266e456326f",
+      "size": 22247019,
+      "built": "2026-12-20",
+      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "075f061b2dbe0ff3f757ddc64724ec1b6ea43b4c24588ddd8f91fca169aff09c",
-      "size": 22323236,
-      "built": "2026-12-08",
-      "notes": "Version 1.0.0 re-issued with the fixes from the every-role test of the hospital system (patient safety, restricted records, billing, dates and words on screens and prints)."
+      "sha256": "77e37aa9b0b34f1816855d99a5bb9d17d66b7280e10b4d54217d81cd36bd35b0",
+      "size": 22528488,
+      "built": "2026-12-20",
+      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "593331762004e46078e6972f3ec0e88f7ad750a6ee22d244a841f3b583d6ee72",
-      "size": 22044796,
-      "built": "2026-12-08",
-      "notes": "Version 1.0.0 re-issued with the fixes from the every-role test of the hospital system (patient safety, restricted records, billing, dates and words on screens and prints)."
+      "sha256": "c5a7349b5d02c5fc24c1c2267870a59ebd8900c47b60699aa99b2050b9c291df",
+      "size": 22195388,
+      "built": "2026-12-20",
+      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
     }
   ]
 }

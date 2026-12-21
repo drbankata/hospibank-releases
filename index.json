@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "79f59131787e7671ac6554094dd1d8a0b601aae211ef58e9038ddf409fd67daf",
-      "size": 22265587,
+      "sha256": "b01851745b60c8c3fcd306540994a5c07291227f33e872b0c5b56c8059a2e260",
+      "size": 22251513,
       "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
+      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "6d1592293cf8b033ad7bf6ee05f91723664b2e48d6d1170c9402e059399cef9c",
-      "size": 22533867,
+      "sha256": "eef35eb4718eab63d6a96b025033219bfc022b337ee42045cd22b63f6e63eae0",
+      "size": 22548462,
       "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
+      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "e2508f8cd58a5b4466fe98f6bbc51a5b626faf96ca3825abb6efd0a1e05624ca",
-      "size": 22179745,
+      "sha256": "b998253ae5f70709f6b31706afb095f3d67a2df94c47fb785283808cc0482a32",
+      "size": 22197997,
       "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
+      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
     }
   ]
 }

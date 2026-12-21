@@ -1,6 +1,6 @@
 {
   "product": "hospibank",
-  "published": "2026-12-20",
+  "published": "2026-12-21",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "035370612e6ff673619b3f57ad1bca4f6df7a9902f77f45da0f98266e456326f",
-      "size": 22247019,
-      "built": "2026-12-20",
-      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
+      "sha256": "79f59131787e7671ac6554094dd1d8a0b601aae211ef58e9038ddf409fd67daf",
+      "size": 22265587,
+      "built": "2026-12-21",
+      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "77e37aa9b0b34f1816855d99a5bb9d17d66b7280e10b4d54217d81cd36bd35b0",
-      "size": 22528488,
-      "built": "2026-12-20",
-      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
+      "sha256": "6d1592293cf8b033ad7bf6ee05f91723664b2e48d6d1170c9402e059399cef9c",
+      "size": 22533867,
+      "built": "2026-12-21",
+      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "c5a7349b5d02c5fc24c1c2267870a59ebd8900c47b60699aa99b2050b9c291df",
-      "size": 22195388,
-      "built": "2026-12-20",
-      "notes": "Version 1.0.0 re-issued with the TunnelBank link: connection code, ABHA steps, records sent again or taken back, and the insurance claim of a stay (Connected Server)."
+      "sha256": "e2508f8cd58a5b4466fe98f6bbc51a5b626faf96ca3825abb6efd0a1e05624ca",
+      "size": 22179745,
+      "built": "2026-12-21",
+      "notes": "Version 1.0.0 re-issued: with the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once, and records that may not stay there are taken back first (Connected Server)."
     }
   ]
 }

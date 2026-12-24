@@ -1,6 +1,6 @@
 {
   "product": "hospibank",
-  "published": "2026-12-21",
+  "published": "2026-12-24",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "b01851745b60c8c3fcd306540994a5c07291227f33e872b0c5b56c8059a2e260",
-      "size": 22251513,
-      "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
+      "sha256": "f2cbe976e4aef59b8786eea557c952de20006de564f73db9673276f49ee8d4e3",
+      "size": 22266349,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "eef35eb4718eab63d6a96b025033219bfc022b337ee42045cd22b63f6e63eae0",
-      "size": 22548462,
-      "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
+      "sha256": "76c74cc6cdd365e463b7db78b96665b9450eea2aa41db987de9ab0daf45ab4d3",
+      "size": 22550421,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "b998253ae5f70709f6b31706afb095f3d67a2df94c47fb785283808cc0482a32",
-      "size": 22197997,
-      "built": "2026-12-21",
-      "notes": "Version 1.0.0 re-issued: when a patient's ABHA number is linked without an ABHA address, the program now says that the address is missing and what to do. With the TunnelBank link, an ABHA address linked after a record went out reaches TunnelBank at once (Connected Server)."
+      "sha256": "4b74579879dbe69557fae07a1563e84e7c599b123dfecf6f3257dca30abe17f3",
+      "size": 22184123,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     }
   ]
 }

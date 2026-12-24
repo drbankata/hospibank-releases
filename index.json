@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "f2cbe976e4aef59b8786eea557c952de20006de564f73db9673276f49ee8d4e3",
-      "size": 22266349,
+      "sha256": "6f609af5d8c7f2694095bac8fa477ab7ec5728789f8313069c7748210970cef3",
+      "size": 22270330,
       "built": "2026-12-24",
-      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "connected-server",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Connected-Server-Windows-1.0.0.bankupdate",
-      "sha256": "76c74cc6cdd365e463b7db78b96665b9450eea2aa41db987de9ab0daf45ab4d3",
-      "size": 22550421,
+      "sha256": "f7e0b7f00cf3183b5d699c96fe3d54e8f05121b5811d7d5c0c06dd2132e82dab",
+      "size": 22533517,
       "built": "2026-12-24",
-      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     },
     {
       "edition": "server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Hospibank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "4b74579879dbe69557fae07a1563e84e7c599b123dfecf6f3257dca30abe17f3",
-      "size": 22184123,
+      "sha256": "b5d72d2e7e577f0bef1b54c29f5fde855e55f6b06825d13f50b409da3564dc84",
+      "size": 22201188,
       "built": "2026-12-24",
-      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
+      "notes": "Re-issue of 1.0.0: in the Server programs, the network address of WSL (Linux inside Windows) or of Hyper-V's Default Switch no longer makes a new server certificate, so the other computers need not trust it again after a restart. Nothing else changes."
     }
   ]
 }
